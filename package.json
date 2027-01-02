@@ -1,0 +1,1 @@
+{"description":"DESATAR — Máquina de Reconstrução de Transformações de Dados: busca em grafo sobre biblioteca fechada de operações para reconstruir como um arquivo virou outro.","name":"desatar","private":true,"scripts":{"test":"node --test tests/engine.test.js"},"version":"1.0.0"}
